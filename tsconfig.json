@@ -23,11 +23,8 @@
     "isolatedModules": true,
     "noUncheckedSideEffectImports": true,
     "moduleDetection": "force",
-    "skipLibCheck": true,
+    "skipLibCheck": true
   },
-  
-  "exclude": [
-    "./vitest.config.ts",
-    "./dist"
-  ]
+
+  "exclude": ["./vitest.config.ts", "./eslint.config.ts", "./dist"]
 }
