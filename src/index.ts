@@ -1,5 +1,15 @@
-const _val = 'f';
+import express from 'express';
 
-console.log("Hello i'm template");
+const HOSTNAME = process.env.APP_HOST;
+const PORT = Number(process.env.APP_PORT);
 
-console.log('Example template value', process.env.MY_EXAMPLE_ENV);
+const app = express();
+
+app.get('/', (req, res) => {
+  res.send('OK');
+});
+
+app.listen(PORT, () => {
+  console.log(`Server running at http://${HOSTNAME}:${PORT}/`);
+});
+

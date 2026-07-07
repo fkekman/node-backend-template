@@ -1,0 +1,9 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: node_template
+    restart: unless-stopped
+    ports:
+      - ${APP_PORT}:3000
