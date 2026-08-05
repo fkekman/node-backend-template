@@ -18,7 +18,6 @@
   "type": "module",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/express": "^5.0.6",
     "@types/node": "^25.9.2",
     "dotenv-cli": "^11.0.0",
     "eslint": "^10.6.0",
@@ -34,8 +33,5 @@
   },
   "allowScripts": {
     "fsevents@2.3.3": true
-  },
-  "dependencies": {
-    "express": "^5.2.1"
   }
 }
